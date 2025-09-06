@@ -21,6 +21,15 @@ public class CreateRecord {
 
 			session.persist(s);
 			
+			
+			
+			Student s1=new Student();
+			s1.setId(1);
+			s1.setName("krishiv");
+			s1.setStandard(1);
+			
+			session.saveOrUpdate(s1);
+			
 
 			transaction.commit();
 			factory.close();
@@ -30,6 +39,9 @@ public class CreateRecord {
 //			To perform multi-row operations Session(I) has provided
 //			Query
 //			Criteria APIs
+			
+//			Transaction (tx) must be created using Session(I) in hibernate for non-select operations. It
+//			is not applicable for select operations
 
 		} catch (Exception e) {
 			System.out.println("Exception Occured due to " + e.getMessage());
