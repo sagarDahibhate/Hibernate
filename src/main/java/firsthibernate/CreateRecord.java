@@ -20,8 +20,10 @@ public class CreateRecord {
 			s.setStandard(1);
 
 			session.persist(s);
+			
 
 			transaction.commit();
+			factory.close();
 
 		} catch (Exception e) {
 			System.out.println("Exception Occured due to " + e.getMessage());
