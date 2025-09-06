@@ -24,6 +24,12 @@ public class CreateRecord {
 
 			transaction.commit();
 			factory.close();
+//			
+//			Above operations are one row  one object (Single row) operations, it means at a time delete
+//			one row , select one row, update one row ……etc.
+//			To perform multi-row operations Session(I) has provided
+//			Query
+//			Criteria APIs
 
 		} catch (Exception e) {
 			System.out.println("Exception Occured due to " + e.getMessage());
